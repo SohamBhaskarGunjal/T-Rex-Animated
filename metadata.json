@@ -1,0 +1,6 @@
+{
+  "name": "T-Rex Dinosaur Game",
+  "description": "A beautifully polished cyber-themed T-Rex dinosaur running game built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
